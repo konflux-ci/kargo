@@ -2,9 +2,9 @@
 metadata:
   version: "1.0"
 artifacts:
-  - download_url: "https://registry.npmjs.org/pnpm/-/pnpm-11.13.1.tgz"
-    checksum: "sha256:10012b57d23b9673bc534168ff56b1ac655ba4a2737ff37f6d9d19a55144afaa"
-    filename: "pnpm-11.13.1.tgz"
+  - download_url: "https://registry.npmjs.org/pnpm/-/pnpm-11.13.0.tgz"
+    checksum: "sha256:865c76bd9111a45ca41f6eeed4067ff0ecdfee9eac83aad24179c83ffebe7599"
+    filename: "pnpm-11.13.0.tgz"
   - download_url: "https://get.helm.sh/helm-v3.22.1-linux-amd64.tar.gz"
     checksum: "sha256:896cf63684a42a723d61c980369d6e588330927deb13676ca0d85006dd6da0ea"
     filename: "helm-linux-amd64.tar.gz"
