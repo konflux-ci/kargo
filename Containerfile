@@ -8,7 +8,7 @@ ARG KARGO_VERSION
 ####################################################################################################
 FROM registry.access.redhat.com/hi/nodejs:26@sha256:bbb8b8e08db30da71f64638c56e9e076fbfffc470a27c23f57c817b03df7cd0b AS ui-builder
 
-ARG PNPM_VERSION=11.13.1
+ARG PNPM_VERSION=11.13.0
 USER 0
 RUN npm install --global /cachi2/output/deps/generic/pnpm-${PNPM_VERSION}.tgz
 
@@ -45,7 +45,6 @@ RUN go mod download
 # Copy source code
 COPY kargo/api/ api/
 COPY kargo/pkg/ pkg/
-COPY kargo/db/ db/
 COPY kargo/cmd/ cmd/
 COPY --from=ui-builder /ui/build pkg/server/ui/
 
