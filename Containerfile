@@ -8,7 +8,7 @@ ARG KARGO_VERSION
 ####################################################################################################
 FROM registry.access.redhat.com/hi/nodejs:26@sha256:bbb8b8e08db30da71f64638c56e9e076fbfffc470a27c23f57c817b03df7cd0b AS ui-builder
 
-ARG PNPM_VERSION=11.13.0
+ARG PNPM_VERSION=11.13.1
 USER 0
 RUN npm install --global /cachi2/output/deps/generic/pnpm-${PNPM_VERSION}.tgz
 
@@ -35,8 +35,8 @@ ENV GOTOOLCHAIN=local
 WORKDIR /kargo
 
 # Copy Go module manifests first for layer caching (multi-module workspace)
-COPY kargo/api/go.mod kargo/api/go.sum api/
-COPY kargo/pkg/x/client/generated/go.mod pkg/x/client/generated/
+COPY kargo/pkg/x/client/go.mod pkg/x/client/
+COPY kargo/pkg/x/promotion/stepconfig/go.mod pkg/x/promotion/stepconfig/
 COPY kargo/go.mod kargo/go.sum ./
 
 # Download dependencies

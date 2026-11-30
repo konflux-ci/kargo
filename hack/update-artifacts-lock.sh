@@ -1,14 +1,32 @@
 #!/usr/bin/env bash
 # Regenerate artifacts.lock.yaml for Hermeto generic prefetch.
-# Run from repo root after bumping PNPM / Helm / tini versions.
+# Run from repo root after bumping Helm / tini versions, or after a kargo
+# submodule bump changes the pnpm version pinned in kargo/ui/package.json.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${ROOT}/artifacts.lock.yaml"
+PACKAGE_JSON="${ROOT}/kargo/ui/package.json"
 WORKDIR="$(mktemp -d)"
 trap 'rm -rf "${WORKDIR}"' EXIT
 
-PNPM_VERSION="${PNPM_VERSION:-11.13.0}"
+# pnpm must match the packageManager pin in kargo/ui/package.json; otherwise it
+# tries to download the pinned version, which fails in hermetic builds.
+if [[ -z "${PNPM_VERSION:-}" ]]; then
+  if [[ ! -f "${PACKAGE_JSON}" ]]; then
+    echo "${PACKAGE_JSON} not found; run 'git submodule update --init' or set PNPM_VERSION" >&2
+    exit 1
+  fi
+  package_manager="$(sed -nE 's/.*"packageManager"[[:space:]]*:[[:space:]]*"([^"]*)".*/\1/p' "${PACKAGE_JSON}")"
+  # pnpm@X.Y.Z[-prerelease], with an optional Corepack "+sha..." suffix.
+  pnpm_re='^pnpm@([0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?)(\+.*)?$'
+  if [[ ! "${package_manager}" =~ ${pnpm_re} ]]; then
+    echo "Could not read a pnpm version from packageManager in ${PACKAGE_JSON} (got '${package_manager}'); set PNPM_VERSION to override" >&2
+    exit 1
+  fi
+  PNPM_VERSION="${BASH_REMATCH[1]}"
+  echo "Using pnpm ${PNPM_VERSION} from packageManager in kargo/ui/package.json"
+fi
 HELM_VERSION="${HELM_VERSION:-v3.22.1}"
 TINI_VERSION="${TINI_VERSION:-v0.19.0}"
 

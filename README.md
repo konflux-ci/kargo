@@ -44,7 +44,8 @@ PipelineRuns set `hermetic: "true"`. Prefetch covers:
 
 - Do not add `curl` / `wget` / `git clone` in `RUN` steps
 - Do not add `microdnf`/`dnf` packages without updating `rpms.in.yaml` and regenerating `rpms.lock.yaml`
-- Bump Helm / tini / pnpm via `./hack/update-artifacts-lock.sh` (or env overrides); script regenerates `artifacts.lock.yaml` and syncs `Containerfile` `ARG PNPM_VERSION`
+- Bump Helm / tini via `./hack/update-artifacts-lock.sh` (or env overrides); script regenerates `artifacts.lock.yaml` and syncs `Containerfile` `ARG PNPM_VERSION`
+- The pnpm version is read from the `packageManager` pin in `kargo/ui/package.json`; re-run the script after submodule bumps that change it
 
 ### Regenerating lockfiles
 

@@ -38,7 +38,7 @@ Konflux builds run with network isolation. Prefetch (gomod, pnpm, generic, rpm) 
 - Do **not** add `curl`, `wget`, or `git clone` in Containerfile `RUN` steps
 - Do **not** add `microdnf`/`dnf` packages without updating `rpms.in.yaml` and running `./hack/update-rpms-lock.sh`
 - After Hummingbird base-image digest bumps, re-run `./hack/update-rpms-lock.sh`
-- After bumping Helm / tini / pnpm, re-run `./hack/update-artifacts-lock.sh`
+- After bumping Helm / tini, or a submodule bump that changes `packageManager` in `kargo/ui/package.json`, re-run `./hack/update-artifacts-lock.sh` (it reads the pnpm version from there)
 
 ## Key Conventions
 - The submodule tracks `main` on this branch. On release branches it will track tags.
