@@ -284,13 +284,13 @@ arches:
     name: libcap
     evr: 2.78-2.1.hum1
     sourcerpm: libcap-2.78-2.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcap-ng-0.9.6-1.1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcap-ng-1.0-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 42260
-    checksum: sha256:0780d7279e18dd5318e1ae12a7070000330067bb667ad606b66da43bda5b36c4
+    size: 43004
+    checksum: sha256:f42a186b9ca69661d3e63ecb718bb43daa487c9fb861ae0a70d2101c85858bb4
     name: libcap-ng
-    evr: 0.9.6-1.1.hum1
-    sourcerpm: libcap-ng-0.9.6-1.1.hum1.src.rpm
+    evr: 1.0-1.hum1
+    sourcerpm: libcap-ng-1.0-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcbor-0.15.0-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 43215
@@ -550,20 +550,20 @@ arches:
     name: openssh-clients
     evr: 10.6p1-2.hum1
     sourcerpm: openssh-10.6p1-2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/o/openssl-fips-provider-upstream-3.5.9-0.6.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/o/openssl-fips-provider-upstream-3.5.10-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 748858
-    checksum: sha256:af85288942f3c67b5f6d3fc4cbf461283d4af7940aee31249a3cee509ee18175
+    size: 749903
+    checksum: sha256:6388d8b06392f7f63c687e71a689d352e6c8e5fd91f578fd70598f3606a1df8a
     name: openssl-fips-provider-upstream
-    evr: 1:3.5.9-0.6.hum1
-    sourcerpm: openssl-3.5.9-0.6.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/o/openssl-libs-3.5.9-0.6.hum1.aarch64.rpm
+    evr: 1:3.5.10-0.1.hum1
+    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/o/openssl-libs-3.5.10-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 2248937
-    checksum: sha256:1173d7d358e74b6934c80a2b02d96db9d5042c222c7909f7f1f9223076fceeb9
+    size: 2253310
+    checksum: sha256:fb8d7dbde92be980d282f0d46242e094d34f4d8062c8f45f9e59bae00b8b01af
     name: openssl-libs
-    evr: 1:3.5.9-0.6.hum1
-    sourcerpm: openssl-3.5.9-0.6.hum1.src.rpm
+    evr: 1:3.5.10-0.1.hum1
+    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/p11-kit-0.26.6-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 579435
@@ -898,12 +898,12 @@ arches:
     checksum: sha256:eb5f956f29f5894cae91132e1173ac2a9f78330c2baeada088edd30ec066934a
     name: libcap
     evr: 2.78-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcap-ng-0.9.6-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcap-ng-1.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 710289
-    checksum: sha256:34d714b07ad97dafb6c5827f9d46c74179a9dc113dc94f119537454a030a9c38
+    size: 324418
+    checksum: sha256:27fafca8a7f71375b019c21da1f1761e1b15754ada08cae74594ddb1dd9abacd
     name: libcap-ng
-    evr: 0.9.6-1.1.hum1
+    evr: 1.0-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcbor-0.15.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 420213
@@ -1072,12 +1072,12 @@ arches:
     checksum: sha256:ee04e12b5cb399907452b7f53c6d0f8f539e42da6247a1606c24638f249e486a
     name: openssh
     evr: 10.6p1-2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/o/openssl-3.5.9-0.6.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/o/openssl-3.5.10-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 54149687
-    checksum: sha256:05f3f61da5d71ed6dbfe442f529aa5887b9dc14027609f77c17a5f63158c7b25
+    size: 54177786
+    checksum: sha256:474bc27f1e8235dfc6c9e953fef974d692ee798457e1e651295be9cf0a7d2424
     name: openssl
-    evr: 1:3.5.9-0.6.hum1
+    evr: 1:3.5.10-0.1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/p11-kit-0.26.6-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 1202116
@@ -1475,13 +1475,13 @@ arches:
     name: libcap
     evr: 2.78-2.1.hum1
     sourcerpm: libcap-2.78-2.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcap-ng-0.9.6-1.1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcap-ng-1.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 41911
-    checksum: sha256:3098c3479753f24c2fbdd4634735890b95d66a00df16257d5a09b7feb16fa985
+    size: 42912
+    checksum: sha256:b1e0dba21669a46eddb6c3c3048113655e3893315501c55ff67db3bf913ab357
     name: libcap-ng
-    evr: 0.9.6-1.1.hum1
-    sourcerpm: libcap-ng-0.9.6-1.1.hum1.src.rpm
+    evr: 1.0-1.hum1
+    sourcerpm: libcap-ng-1.0-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcbor-0.15.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 44802
@@ -1741,20 +1741,20 @@ arches:
     name: openssh-clients
     evr: 10.6p1-2.hum1
     sourcerpm: openssh-10.6p1-2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-fips-provider-upstream-3.5.9-0.6.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-fips-provider-upstream-3.5.10-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 876571
-    checksum: sha256:1abe389c6d144178985cb440dc033e61a2fde09e966591d4689fb6e3c38b1fcb
+    size: 877823
+    checksum: sha256:d70bb2ddc08747eb173891fb9f32a6a0e7bcd890082b71d8c4f2bb2a2788b89e
     name: openssl-fips-provider-upstream
-    evr: 1:3.5.9-0.6.hum1
-    sourcerpm: openssl-3.5.9-0.6.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-libs-3.5.9-0.6.hum1.x86_64.rpm
+    evr: 1:3.5.10-0.1.hum1
+    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/o/openssl-libs-3.5.10-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 2487463
-    checksum: sha256:67b8a0eab6666967c65b1efe8d45c478e68ad97f472243191078c9ec6425c9f4
+    size: 2488971
+    checksum: sha256:3b86a9a8f37f7d6fa5a2db1ba42e60ae701e5c07b0fe1c817651883564b75f60
     name: openssl-libs
-    evr: 1:3.5.9-0.6.hum1
-    sourcerpm: openssl-3.5.9-0.6.hum1.src.rpm
+    evr: 1:3.5.10-0.1.hum1
+    sourcerpm: openssl-3.5.10-0.1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/p11-kit-0.26.6-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 599900
@@ -2089,12 +2089,12 @@ arches:
     checksum: sha256:eb5f956f29f5894cae91132e1173ac2a9f78330c2baeada088edd30ec066934a
     name: libcap
     evr: 2.78-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcap-ng-0.9.6-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcap-ng-1.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 710289
-    checksum: sha256:34d714b07ad97dafb6c5827f9d46c74179a9dc113dc94f119537454a030a9c38
+    size: 324418
+    checksum: sha256:27fafca8a7f71375b019c21da1f1761e1b15754ada08cae74594ddb1dd9abacd
     name: libcap-ng
-    evr: 0.9.6-1.1.hum1
+    evr: 1.0-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libcbor-0.15.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 420213
@@ -2263,12 +2263,12 @@ arches:
     checksum: sha256:ee04e12b5cb399907452b7f53c6d0f8f539e42da6247a1606c24638f249e486a
     name: openssh
     evr: 10.6p1-2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/o/openssl-3.5.9-0.6.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/o/openssl-3.5.10-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 54149687
-    checksum: sha256:05f3f61da5d71ed6dbfe442f529aa5887b9dc14027609f77c17a5f63158c7b25
+    size: 54177786
+    checksum: sha256:474bc27f1e8235dfc6c9e953fef974d692ee798457e1e651295be9cf0a7d2424
     name: openssl
-    evr: 1:3.5.9-0.6.hum1
+    evr: 1:3.5.10-0.1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/p11-kit-0.26.6-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 1202116
