@@ -148,7 +148,7 @@ RUN case "${TARGETARCH}" in \
 ####################################################################################################
 # final
 ####################################################################################################
-FROM registry.access.redhat.com/hi/core-runtime:latest@sha256:b89211eabec2378de257b754643579aabb9b87bc67ed8411dcef0b9ef8142d68 AS final
+FROM registry.access.redhat.com/hi/core-runtime:latest@sha256:6e28c6b2a47f5198d1c53f0f0b20b6fd17cfa086e93644d76aeeb68fb06473e0 AS final
 
 ARG KARGO_VERSION
 ARG TARGETARCH=amd64
