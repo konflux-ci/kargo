@@ -74,7 +74,7 @@ RUN go build \
 # Use 'builder' version of core-runtime so 'dnf' is available for installing
 # the tools and assembling the Git runtime payload.
 ####################################################################################################
-FROM registry.access.redhat.com/hi/core-runtime:latest-builder@sha256:0b1cb132602c345749400c4126505c0874043c0dc22d14066aea4521bdf30d72 AS tools
+FROM registry.access.redhat.com/hi/core-runtime:latest-builder@sha256:bf059f7a4211011247cc44fb4479420f8ff5f95bf3f1d0e6dc524d4501d03452 AS tools
 
 ARG TARGETOS=linux
 ARG TARGETARCH=amd64
