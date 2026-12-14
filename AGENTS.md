@@ -47,3 +47,8 @@ Konflux builds run with network isolation. Prefetch (gomod, pnpm, generic, rpm) 
 - The Containerfile uses `GOTOOLCHAIN=local` to handle minor Go version mismatches.
 - Runtime image runs as non-root (UID 65532) and includes git, gpg, openssh (required by Kargo at runtime).
 - The image includes Helm and tini as runtime tools.
+
+## Review guidance for bot PRs
+- MintMaker convergence PRs (branches `konflux/references/*`, `konflux/mintmaker/*`) may bundle structural pipeline changes (new tasks, parameter updates) alongside digest bumps. This is the expected convergence workflow, not scope-creep.
+- YAML key ordering in Tekton task blocks varies across MintMaker-generated updates and is not a style concern.
+- New pipeline tasks (e.g., SAST scan stages) added by MintMaker are part of managed-pipeline convergence and do not require separate issue authorization.
