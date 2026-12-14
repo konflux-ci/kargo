@@ -6,7 +6,7 @@ ARG KARGO_VERSION
 ####################################################################################################
 # ui-builder
 ####################################################################################################
-FROM registry.access.redhat.com/hi/nodejs:26@sha256:bbb8b8e08db30da71f64638c56e9e076fbfffc470a27c23f57c817b03df7cd0b AS ui-builder
+FROM registry.access.redhat.com/hi/nodejs:26@sha256:7375e789d05bf19993a563656d4ca4de9317de264135639cf68ac9736c4663d5 AS ui-builder
 
 ARG PNPM_VERSION=11.13.1
 USER 0
