@@ -81,20 +81,20 @@ arches:
     name: cyrus-sasl-lib
     evr: 2.1.28-37.2.hum1
     sourcerpm: cyrus-sasl-2.1.28-37.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/e/expat-2.11.0-0.3.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/e/expat-2.11.0-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 147333
-    checksum: sha256:5c42deb144b56bd11917808a0b655656f8abd34fc1e3618a473722bba0f852c9
+    size: 147325
+    checksum: sha256:775da7bc2668da1312d4ac2340a50595f4ed00a934fe4e74949370eeaae83b46
     name: expat
-    evr: 2.11.0-0.3.hum1
-    sourcerpm: expat-2.11.0-0.3.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/f/filesystem-3.18-59.1.hum1.aarch64.rpm
+    evr: 2.11.0-1.hum1
+    sourcerpm: expat-2.11.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/f/filesystem-3.18-60.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 7558370
-    checksum: sha256:36264a3a8b4466f3ac23dae36a6f8e8f1fba85a5f21569d8779dd22418fe9ca0
+    size: 7508321
+    checksum: sha256:ade81200b60162e33a6c2db21c54f4f0b16a90c36326490ee64b36b319cf5ff5
     name: filesystem
-    evr: 3.18-59.1.hum1
-    sourcerpm: filesystem-3.18-59.1.hum1.src.rpm
+    evr: 3.18-60.hum1
+    sourcerpm: filesystem-3.18-60.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/f/findutils-4.11.0-2.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 624469
@@ -116,34 +116,34 @@ arches:
     name: git-core
     evr: 2.56.1-1.1.hum1
     sourcerpm: git-2.56.1-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-2.43-9.7.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-2.43-10.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 2065843
-    checksum: sha256:b4374a8c5037d145b718db57b85382759987ab01db6a3d7d37bcdcda43aeab0c
+    size: 2068712
+    checksum: sha256:28dc5c90e61ec08b96a425150485864009e3d6edfd84cdba4549da8f7953c29f
     name: glibc
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-common-2.43-9.7.hum1.aarch64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-common-2.43-10.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 379142
-    checksum: sha256:d24a87411a11a7ca92f5d0f62f285c7fe8601a8064945e83a08c1b795ea19a99
+    size: 382278
+    checksum: sha256:67ecd8b733eb8b95642bc0ff8a0c3d637def62719eff541c3c3980a0fa73c993
     name: glibc-common
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-gconv-extra-2.43-9.7.hum1.aarch64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-gconv-extra-2.43-10.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 1907507
-    checksum: sha256:2d714f5970558aee77ead749f7430d489d14f69e886c7ec4bd225a0d5bb9d294
+    size: 1908455
+    checksum: sha256:4e42598954fd14289eae24d10b975e2af6a78eac60e37deaf8bc0712bd1d8fd3
     name: glibc-gconv-extra
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-minimal-langpack-2.43-9.7.hum1.aarch64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/glibc-minimal-langpack-2.43-10.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 90853
-    checksum: sha256:3c6f5374332001ffeb520c91d772c7993b598d46d0293161c2a1eeb5354e5218
+    size: 93793
+    checksum: sha256:b0b3a3ac6e0d19a684e4f9e6850421a7d99ee8841d3485275759272c981713bb
     name: glibc-minimal-langpack
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/gmp-6.3.0-6.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 284089
@@ -200,13 +200,13 @@ arches:
     name: gnupg2-verify
     evr: 2.4.9-19.hum1
     sourcerpm: gnupg2-2.4.9-19.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/gnutls-3.8.14-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/gnutls-3.8.14-2.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 1382406
-    checksum: sha256:c86fe011a8f42181ec125cf197b143a023ce457f4f2279e98adf00cf49f876a5
+    size: 1377032
+    checksum: sha256:74d063dc1e5a653b693cd9f249fbbc947dc9e9db83d64d494074bd10b74cb524
     name: gnutls
-    evr: 3.8.14-1.hum1
-    sourcerpm: gnutls-3.8.14-1.hum1.src.rpm
+    evr: 3.8.14-2.hum1
+    sourcerpm: gnutls-3.8.14-2.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/g/grep-3.12-5.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 310793
@@ -235,20 +235,20 @@ arches:
     name: keyutils-libs
     evr: 1.6.3-8.1.hum1
     sourcerpm: keyutils-1.6.3-8.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/k/krb5-libs-1.22.3-1.1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/k/krb5-libs-1.22.4-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 792741
-    checksum: sha256:17ec2468de28d1bd110e8e3dd960ac9b450ff3e4e03d81ec8635ccb3e4dc898d
+    size: 794069
+    checksum: sha256:8cb6f26e15ad13e3932adb3bc742d7af6db0b047c2436f751af59da0082436c4
     name: krb5-libs
-    evr: 1.22.3-1.1.hum1
-    sourcerpm: krb5-1.22.3-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/less-710-2.hum1.aarch64.rpm
+    evr: 1.22.4-1.hum1
+    sourcerpm: krb5-1.22.4-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/less-710-4.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 240269
-    checksum: sha256:1a9be7eb3842cc4c473a40dacbb2ad8a9e6ef171fbfa3e126916e9aef297be92
+    size: 240560
+    checksum: sha256:bf5a2a317566da5baa28c8755afb78c80596fcdc3732e0e22e778288370c1a7a
     name: less
-    evr: 710-2.hum1
-    sourcerpm: less-710-2.hum1.src.rpm
+    evr: 710-4.hum1
+    sourcerpm: less-710-4.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libacl-2.4.0-3.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 33589
@@ -263,13 +263,13 @@ arches:
     name: libassuan
     evr: 2.5.7-6.1.hum1
     sourcerpm: libassuan-2.5.7-6.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libattr-2.6.0-9.1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libattr-2.6.0-2.2.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 24091
-    checksum: sha256:56c33544020f0edd97ea632bae120665385d6ff5fc6f3182b7ad9eba2ecc6355
+    size: 24555
+    checksum: sha256:c6831ee836f62a2136993e9c96bf5e4cd3055b615227bbce33a9fece49393104
     name: libattr
-    evr: 2.6.0-9.1.hum1
-    sourcerpm: attr-2.6.0-9.1.hum1.src.rpm
+    evr: 2.6.0-2.2.hum1
+    sourcerpm: attr-2.6.0-2.2.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libbrotli-1.2.1-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 364193
@@ -298,13 +298,13 @@ arches:
     name: libcbor
     evr: 0.15.1-1.hum1
     sourcerpm: libcbor-0.15.1-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcom_err-1.47.4-2.1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcom_err-1.47.4-3.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 33325
-    checksum: sha256:56ac6d861a03032fcb2e8d64868eb1d7aded205a60c885781bb65de3e9a52739
+    size: 33029
+    checksum: sha256:4a94dd27abbe73877708d796b5788698d2abe0ac43e9a2f55fbc337b804b483e
     name: libcom_err
-    evr: 1.47.4-2.1.hum1
-    sourcerpm: e2fsprogs-1.47.4-2.1.hum1.src.rpm
+    evr: 1.47.4-3.hum1
+    sourcerpm: e2fsprogs-1.47.4-3.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libcurl-8.24.0-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 495633
@@ -382,20 +382,20 @@ arches:
     name: libksba
     evr: 1.9.2-1.hum1
     sourcerpm: libksba-1.9.2-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libnghttp2-1.71.0-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libnghttp2-1.72.0-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 83241
-    checksum: sha256:ab9cf6c9f155ecf316224bf3ddd738ce9b0e59f24555ca9823f9b03dcfae442f
+    size: 85225
+    checksum: sha256:55f881155d44a9304104eb4e6f568356faafac95950f0ad2f315e0e8a24a3257
     name: libnghttp2
-    evr: 1.71.0-1.hum1
-    sourcerpm: nghttp2-1.71.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libnghttp3-1.19.0-1.hum1.aarch64.rpm
+    evr: 1.72.0-0.1.hum1
+    sourcerpm: nghttp2-1.72.0-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libnghttp3-1.20.0-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 77074
-    checksum: sha256:978ca34ffad44ef08c7f47858babccbb7e1080f5b3595d623c5fe23863175e56
+    size: 80264
+    checksum: sha256:899544915edfd522f1f5dbf9e0b6f55880f0d372553d151eb7654801a09d07af
     name: libnghttp3
-    evr: 1.19.0-1.hum1
-    sourcerpm: nghttp3-1.19.0-1.hum1.src.rpm
+    evr: 1.20.0-1.hum1
+    sourcerpm: nghttp3-1.20.0-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libpsl-0.23.3-1.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 74288
@@ -403,20 +403,20 @@ arches:
     name: libpsl
     evr: 0.23.3-1.1.hum1
     sourcerpm: libpsl-0.23.3-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libselinux-3.12-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libselinux-3.12.1-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 111574
-    checksum: sha256:f25b7fdfd1f79a32fc452cf64adec3b4976fa0527628a6f20f6e6239a62945a5
+    size: 111910
+    checksum: sha256:f951a1b2ea14ea752e6a59b43046c466ae47d58b8dc8a8db04110845d756605f
     name: libselinux
-    evr: 3.12-1.hum1
-    sourcerpm: libselinux-3.12-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libsepol-3.12-1.hum1.aarch64.rpm
+    evr: 3.12.1-1.hum1
+    sourcerpm: libselinux-3.12.1-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libsepol-3.12.1-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 335368
-    checksum: sha256:190b62b9dd20ebaca144d490ea9dc6dbdb0845909f65c5219ff8988cd1d3e2ca
+    size: 335322
+    checksum: sha256:9b920f6a65777051240b5e9fcf4ba324edb88cafe1a942f4e174c52dbe851b31
     name: libsepol
-    evr: 3.12-1.hum1
-    sourcerpm: libsepol-3.12-1.hum1.src.rpm
+    evr: 3.12.1-1.hum1
+    sourcerpm: libsepol-3.12.1-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libssh-0.12.2-2.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 288545
@@ -438,13 +438,13 @@ arches:
     name: libtasn1
     evr: 4.21.0-4.hum1
     sourcerpm: libtasn1-4.21.0-4.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libtool-ltdl-2.6.2-2.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libtool-ltdl-2.6.2-3.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 41304
-    checksum: sha256:95a3fa6e3bd002f34aacd7ecca92b50c5ad07a25b1f43e004df51fc45955d0a2
+    size: 41314
+    checksum: sha256:57c438074e3ce0633d6f83f14db9852f9021e829d50aa553d13613c178c3b78d
     name: libtool-ltdl
-    evr: 2.6.2-2.hum1
-    sourcerpm: libtool-2.6.2-2.hum1.src.rpm
+    evr: 2.6.2-3.hum1
+    sourcerpm: libtool-2.6.2-3.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/l/libunistring-1.5-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 625857
@@ -487,20 +487,20 @@ arches:
     name: mpdecimal
     evr: 4.0.1-4.1.hum1
     sourcerpm: mpdecimal-4.0.1-4.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ncurses-base-6.6-3.1.hum1.noarch.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ncurses-base-6.6-4.hum1.noarch.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 108940
-    checksum: sha256:30ed71a8e8b6f1ac606e56c8a44e17dae4c62a85aa24e90008f198aacd175560
+    size: 108912
+    checksum: sha256:207e3a97d96f095d556214c281c2f11fc8af3aeeea0026856e2f67b516206118
     name: ncurses-base
-    evr: 6.6-3.1.hum1
-    sourcerpm: ncurses-6.6-3.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ncurses-libs-6.6-3.1.hum1.aarch64.rpm
+    evr: 6.6-4.hum1
+    sourcerpm: ncurses-6.6-4.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ncurses-libs-6.6-4.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 344648
-    checksum: sha256:afa53ba0e692dfc3549128517e373113a8316d48c831a27a66f6d7abc86dbe9d
+    size: 345023
+    checksum: sha256:5c4841cccbed75e942c4f7579261b799ed63833d562141c4c5db6f813fdc7f2b
     name: ncurses-libs
-    evr: 6.6-3.1.hum1
-    sourcerpm: ncurses-6.6-3.1.hum1.src.rpm
+    evr: 6.6-4.hum1
+    sourcerpm: ncurses-6.6-4.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/nettle-4.0-5.5.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 445555
@@ -508,20 +508,20 @@ arches:
     name: nettle
     evr: 4.0-5.5.hum1
     sourcerpm: nettle-4.0-5.5.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ngtcp2-1.26.0-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ngtcp2-1.27.0-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 170277
-    checksum: sha256:49d2b1e26865273dc534b1554d4c47cc5bc73b1e1dfcf953342ac68f5eff5fa3
+    size: 174699
+    checksum: sha256:ae1911ac6419d941b86103f25fd2170fbbda02eb5e11b159042491e21e89ea15
     name: ngtcp2
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ngtcp2-crypto-ossl-1.26.0-1.hum1.aarch64.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/ngtcp2-crypto-ossl-1.27.0-0.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 31682
-    checksum: sha256:35338d60266bef13ba6d34c4996c31f0a0c7ffbf73ac159878ba207955463622
+    size: 31800
+    checksum: sha256:fa8c3671d32209a714813044aa16c31603d25c1d4caba498a92ca397b04415c6
     name: ngtcp2-crypto-ossl
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/n/npth-1.8-6.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 30751
@@ -585,27 +585,27 @@ arches:
     name: pam-libs
     evr: 1.7.2-4.2.hum1
     sourcerpm: pam-1.7.2-4.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/pcre2-10.49-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/pcre2-10.50-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 264977
-    checksum: sha256:e45b1d0425e14a74603fc97fde9b7b8b519a7a023281af4d940305a668a1168d
+    size: 262085
+    checksum: sha256:e66eae74f24175976cf65dae2ac57a6211e1e1502f93f289347b506552c7214a
     name: pcre2
-    evr: 10.49-1.hum1
-    sourcerpm: pcre2-10.49-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/pcre2-syntax-10.49-1.hum1.noarch.rpm
+    evr: 10.50-1.hum1
+    sourcerpm: pcre2-10.50-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/pcre2-syntax-10.50-1.hum1.noarch.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 179283
-    checksum: sha256:85986f0689fdae9e7e3a60903a2df92e2f617cb9899665ffd7eb888a0efd1295
+    size: 192252
+    checksum: sha256:c3626cbf82b53b2c7820c06f9f3f6649f9bbe87e7c00861c14fe147cde9b2e90
     name: pcre2-syntax
-    evr: 10.49-1.hum1
-    sourcerpm: pcre2-10.49-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/publicsuffix-list-dafsa-20260624-2.1.hum1.noarch.rpm
+    evr: 10.50-1.hum1
+    sourcerpm: pcre2-10.50-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/publicsuffix-list-dafsa-20261213-1.hum1.noarch.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 67841
-    checksum: sha256:2e118c20f143a368d7a2368e0f6d56000223f2bccffa1eca31aed565e87bc3ea
+    size: 69741
+    checksum: sha256:958830685327ce132414ecfb23f7c748280bf153d62812725f30cb3ad00bfc73
     name: publicsuffix-list-dafsa
-    evr: 20260624-2.1.hum1
-    sourcerpm: publicsuffix-list-20260624-2.1.hum1.src.rpm
+    evr: 20261213-1.hum1
+    sourcerpm: publicsuffix-list-20261213-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python-pip-wheel-26.3-1.hum1.noarch.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 1375972
@@ -613,27 +613,27 @@ arches:
     name: python-pip-wheel
     evr: 26.3-1.hum1
     sourcerpm: python-pip-26.3-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python-unversioned-command-3.14.10-2.2.hum1.noarch.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python-unversioned-command-3.14.11-1.hum1.noarch.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 18397
-    checksum: sha256:d02a4ccac01bfceefdf1d3218e3cac35d34df7481a2cced0abb2e723ba6c5db7
+    size: 18392
+    checksum: sha256:e6ee9088c2190665091356d9fb1a36af3cb61a5906309eec69c9ff04ca6e8726
     name: python-unversioned-command
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python3-3.14.10-2.2.hum1.aarch64.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python3-3.14.11-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 36958
-    checksum: sha256:1965bc61dec8f91f2f924e43546c1d471cff2f447ca8e108c2e78fb5dcaf4858
+    size: 36934
+    checksum: sha256:9480a3e514ecac96808f8d14460d593cc49f5e76f9db646dcd3a7b21377068f6
     name: python3
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python3-libs-3.14.10-2.2.hum1.aarch64.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/p/python3-libs-3.14.11-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 10526240
-    checksum: sha256:ee34f966ed244573afd053f379319ff94d59f09e74833197862a0498f8e51071
+    size: 10543846
+    checksum: sha256:a100774f7f632cb029b24d663e8ff475ba4192e6033e689c3512f154eb185301
     name: python3-libs
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/r/readline-8.3-7.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 232852
@@ -655,20 +655,20 @@ arches:
     name: setup
     evr: 2.15.1-5.hum1
     sourcerpm: setup-2.15.1-5.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/s/sqlite-libs-3.55.0-1.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/s/sqlite-libs-3.55.0-1.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 827234
-    checksum: sha256:c6d62b8fabfa44e551c62906ef03d18640e953ee62f283e537920dae3f93047e
+    size: 827393
+    checksum: sha256:6208bb31aa24b88ae4b5a2bec88f9093670bdb5326634ab4cb6d94ab7801c814
     name: sqlite-libs
-    evr: 3.55.0-1.hum1
-    sourcerpm: sqlite-3.55.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/s/systemd-libs-261.2-1.1.hum1.aarch64.rpm
+    evr: 3.55.0-1.1.hum1
+    sourcerpm: sqlite-3.55.0-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/s/systemd-libs-263-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 884175
-    checksum: sha256:78c4b8c6a9cfaf659ef311cf0b930a42b1b81723157efc5435161fbae4039cf1
+    size: 946093
+    checksum: sha256:8e6755d188b9c621af2fbab0a26f989a8bce2182d76cef95766c883c5c8c4d5a
     name: systemd-libs
-    evr: 261.2-1.1.hum1
-    sourcerpm: systemd-261.2-1.1.hum1.src.rpm
+    evr: 263-1.hum1
+    sourcerpm: systemd-263-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/t/tar-1.35-10.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 884210
@@ -697,13 +697,13 @@ arches:
     name: unzip
     evr: 6.0-71.1.hum1
     sourcerpm: unzip-6.0-71.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/x/xz-libs-5.8.4-3.hum1.aarch64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/x/xz-libs-5.8.5-1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
-    size: 120309
-    checksum: sha256:b1a62e3ac439c4607f4d23757df96f357df433e45550db8ed1980dcdfe59d952
+    size: 122236
+    checksum: sha256:3267cf2718d7c40408cc16c02372c6c5e878ef7c0abd97c3a075cd6e344b5e42
     name: xz-libs
-    evr: 1:5.8.4-3.hum1
-    sourcerpm: xz-5.8.4-3.hum1.src.rpm
+    evr: 1:5.8.5-1.hum1
+    sourcerpm: xz-5.8.5-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/aarch64/Packages/z/zlib-ng-compat-2.3.3-6.1.hum1.aarch64.rpm
     repoid: public-hummingbird-aarch64-rpms
     size: 78323
@@ -718,6 +718,12 @@ arches:
     checksum: sha256:5ce20eee9153b8815f6ab7ff6f81f7b1f8b2686f164dcc526017e76be83bcb52
     name: acl
     evr: 2.4.0-3.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/a/attr-2.6.0-2.2.hum1.src.rpm
+    repoid: public-hummingbird-source-rpms
+    size: 398656
+    checksum: sha256:90a387e4a19d977b964e8849c79394788925167034131e28202b72c1afb921b6
+    name: attr
+    evr: 2.6.0-2.2.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/a/audit-4.2.2-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 852228
@@ -778,24 +784,24 @@ arches:
     checksum: sha256:037ba9c6e5ab548739bc3197d5360da9cb1e36fc7dcf0de34008b6a3b237892e
     name: cyrus-sasl
     evr: 2.1.28-37.2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/e2fsprogs-1.47.4-2.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/e2fsprogs-1.47.4-3.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 7760806
-    checksum: sha256:fbec2afbe768d6be838f304ca4003b21630e5e759bb1fd2e9a79b636d90c1842
+    size: 7684144
+    checksum: sha256:842ebedf2088d365b0e6557b9cb4dd1807b47260d45fba370d8895b135934f40
     name: e2fsprogs
-    evr: 1.47.4-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/expat-2.11.0-0.3.hum1.src.rpm
+    evr: 1.47.4-3.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/expat-2.11.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 932294
-    checksum: sha256:25eb78dd17752070fa867db3e6aa1d6fd5e2562b481c3022a291e61eb6534f0b
+    size: 933358
+    checksum: sha256:4a53caed065321e38ca80225ac783cd281417760c26fa497c6f965b7a34a0014
     name: expat
-    evr: 2.11.0-0.3.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/filesystem-3.18-59.1.hum1.src.rpm
+    evr: 2.11.0-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/filesystem-3.18-60.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 307069
-    checksum: sha256:716eceb88a66a435893d53acffc5236d0da0f69240cb855be5d77cd216d76c34
+    size: 307073
+    checksum: sha256:207030c4f5381da6b19f07f48ecf0d1c19126c3b61a049a370c3a0698af1aaaa
     name: filesystem
-    evr: 3.18-59.1.hum1
+    evr: 3.18-60.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/findutils-4.11.0-2.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2544119
@@ -820,12 +826,12 @@ arches:
     checksum: sha256:92ded86ea467be8ef12316ea83f84e27c34b056adc3958d8e791f2fd9a269c20
     name: git
     evr: 2.56.1-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/glibc-2.43-9.7.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/glibc-2.43-10.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 22524643
-    checksum: sha256:e34420286ea0f555aad3699791283d163c1d7a9aff9638e96464bda519214f8f
+    size: 21976027
+    checksum: sha256:2f9413444c4d74a0caff9b196be5270e5f59289d41b4231cfead2afe5a746ff1
     name: glibc
-    evr: 2.43-9.7.hum1
+    evr: 2.43-10.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gmp-6.3.0-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2179011
@@ -844,12 +850,12 @@ arches:
     checksum: sha256:aa52aa3714710c34be35a8de662d9105b132bcbed21138a0cae4aabf1a0e3f3c
     name: gnupg2
     evr: 2.4.9-19.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gnutls-3.8.14-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gnutls-3.8.14-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 55710675
-    checksum: sha256:45eeaac36d15133653f47b30f23bb97a5b4659444d5ad3472c768f70d13c1e93
+    size: 60223134
+    checksum: sha256:aecc3d4fa778ed4951b0c68770ce832998980b62ae6a7d66bdf3929c78e74172
     name: gnutls
-    evr: 3.8.14-1.hum1
+    evr: 3.8.14-2.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/grep-3.12-5.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2166369
@@ -874,18 +880,18 @@ arches:
     checksum: sha256:2213332e70007bf28b543d3f732eaf98ad6967735f03d162565c922dc7df03d1
     name: keyutils
     evr: 1.6.3-8.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/k/krb5-1.22.3-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/k/krb5-1.22.4-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 8878342
-    checksum: sha256:85d91a1b4ce2ca7174b11cced35813c2a3d5941e1de2b27a9d4a8512ea297b17
+    size: 8888915
+    checksum: sha256:0972cb51643f489c6eb1979be2e45973b7498c402a42dc2cc8c464fcd5b01b8a
     name: krb5
-    evr: 1.22.3-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/less-710-2.hum1.src.rpm
+    evr: 1.22.4-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/less-710-4.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 1158775
-    checksum: sha256:f9522886911be498efc8e91ad66f9e65f19d65ed338477b0754803a76c160b92
+    size: 1159549
+    checksum: sha256:5d28a09695b641ef3d96d8d10ff50bee15be5a74d1d46a5ce356a4c34177526b
     name: less
-    evr: 710-2.hum1
+    evr: 710-4.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libassuan-2.5.7-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 642027
@@ -970,18 +976,18 @@ arches:
     checksum: sha256:2d5e164029e9315942dd9335eb954a841f47c9685580e5fca18407ffa0512b3e
     name: libpsl
     evr: 0.23.3-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libselinux-3.12-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libselinux-3.12.1-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 334126
-    checksum: sha256:fede13fdf6a570dbbe7212314585e6378553d429c7dba413e1ac151dc66e4636
+    size: 336830
+    checksum: sha256:16164a50600042942baf3a1a73c5bf7aa9997d36a58600942e71128a5441e875
     name: libselinux
-    evr: 3.12-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libsepol-3.12-1.hum1.src.rpm
+    evr: 3.12.1-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libsepol-3.12.1-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 592823
-    checksum: sha256:341cad1de4882c41f7625065d85ecd0c2f03728085fcac332644c2321361c1d3
+    size: 597412
+    checksum: sha256:baab7d882026254b79de482aa3560f2c1e4fba0acf7ff4ad4d699ba74b947b7c
     name: libsepol
-    evr: 3.12-1.hum1
+    evr: 3.12.1-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libssh-0.12.2-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 788197
@@ -994,12 +1000,12 @@ arches:
     checksum: sha256:633d57b2e9aea54f5641638344f33c59024f1114701a6cd9416d2c3c96f6ca22
     name: libtasn1
     evr: 4.21.0-4.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libtool-2.6.2-2.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libtool-2.6.2-3.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 1124121
-    checksum: sha256:4cbfcfb18fd6e0200a23e2061f8265e271b02452e2681df29025c29c9d9d9ede
+    size: 1124126
+    checksum: sha256:72e5f0d22f71bcb9d53c3b8d510b851c3c902262dbeffe8adff88c8e41b87d57
     name: libtool
-    evr: 2.6.2-2.hum1
+    evr: 2.6.2-3.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libunistring-1.5-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2878498
@@ -1024,36 +1030,36 @@ arches:
     checksum: sha256:6502b1bb3f4da42b9223aacaab27c5fe3d19f02f57fe091948a6f5245e8805ba
     name: mpdecimal
     evr: 4.0.1-4.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ncurses-6.6-3.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ncurses-6.6-4.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 3866169
-    checksum: sha256:a3a40becd64e71e8ebedbc17f52fefc4afa02ec7d50970befccb275e1d41715c
+    size: 3875345
+    checksum: sha256:8873f4fa676b5d094d06c1b336e29075d983fa39314dbf95970b8b5d63c9072a
     name: ncurses
-    evr: 6.6-3.1.hum1
+    evr: 6.6-4.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nettle-4.0-5.5.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2689505
     checksum: sha256:9ffe45a679156f2284dfac351721e2572377b8e18665d78a5af24d70a79b9871
     name: nettle
     evr: 4.0-5.5.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp2-1.71.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp2-1.72.0-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2064278
-    checksum: sha256:a740d2aa45ada5e2c1196dfd0289936135c92d194283aca05469810edeed13cd
+    size: 2843199
+    checksum: sha256:1919809c21887277fe91c94b7b652dfefff125afacb124d8d2ce2c0dbf820276
     name: nghttp2
-    evr: 1.71.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp3-1.19.0-1.hum1.src.rpm
+    evr: 1.72.0-0.1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp3-1.20.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 445356
-    checksum: sha256:5ed1c88fd1c43275a9e6e22d37a2161ce8c6a806f41b99d11053eaa4d9496e72
+    size: 465768
+    checksum: sha256:1757b4fa0d9791dbf0d746b446a449ca2475dc8ce329d2bd55f5a05bd162dfaa
     name: nghttp3
-    evr: 1.19.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ngtcp2-1.26.0-1.hum1.src.rpm
+    evr: 1.20.0-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ngtcp2-1.27.0-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 777655
-    checksum: sha256:f322a6e17fdab973bf1b1604730c48f727b149dcbe173b1d83a08fb8d05c73fe
+    size: 788959
+    checksum: sha256:795c2eaf4b869384d16268e483cbfcd31d867a4fb7423dc9552d5788322a71cf
     name: ngtcp2
-    evr: 1.26.0-1.hum1
+    evr: 1.27.0-0.1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/npth-1.8-6.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 343244
@@ -1090,30 +1096,30 @@ arches:
     checksum: sha256:ee3d242186b71bdf12b49dbc574e69cbba50a7250f5f433b639dc5d6e73aa2bf
     name: pam
     evr: 1.7.2-4.2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/pcre2-10.49-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/pcre2-10.50-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2252493
-    checksum: sha256:e705c4af662c3bc99094bd3f167cee759daba1124056ac1c6c91b90eff34d8b1
+    size: 2637107
+    checksum: sha256:d7e67d4decb0888d4d852f4bd2d8bedb0dd042244afb3a5300aff1c1da3f6957
     name: pcre2
-    evr: 10.49-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/publicsuffix-list-20260624-2.1.hum1.src.rpm
+    evr: 10.50-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/publicsuffix-list-20261213-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 113640
-    checksum: sha256:289215502f926ebde07e6e2ff12bda92dcce172d26905cb37f4b55ac9d957e17
+    size: 118592
+    checksum: sha256:05d3e55e970ed2417f8fd50bd06fc1277d06532facef19081194985d34d5dcc4
     name: publicsuffix-list
-    evr: 20260624-2.1.hum1
+    evr: 20261213-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python-pip-26.3-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 10664439
     checksum: sha256:bb5f8a3f961ad46f42283be8eeca1e32616a20466b8c1bd29fc5a07f3734f4f3
     name: python-pip
     evr: 26.3-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python3.14-3.14.10-2.2.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python3.14-3.14.11-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 24415985
-    checksum: sha256:13c9e9d27a072cbf86aefcf55a29b4174dee50c64741a0e6599f45025fed1915
+    size: 24406560
+    checksum: sha256:630a979091f39315a095974a9906f2338feab0ca3797580d2d07e93ee135794d
     name: python3.14
-    evr: 3.14.10-2.2.hum1
+    evr: 3.14.11-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/r/readline-8.3-7.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 3468290
@@ -1132,18 +1138,18 @@ arches:
     checksum: sha256:478d2d9c51818c4a676ea3b8b4e31a2745ad938e3d7379136ef6f88783f2ee0c
     name: setup
     evr: 2.15.1-5.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/sqlite-3.55.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/sqlite-3.55.0-1.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 26710989
-    checksum: sha256:28a78a1b011e6a5ca83f43c2952594b7bb89741dde6fcc188ed27d637539703b
+    size: 26719658
+    checksum: sha256:82ba18165b19943212aba0c0daf685a842474e887c8510249e180ab43cd02636
     name: sqlite
-    evr: 3.55.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/systemd-261.2-1.1.hum1.src.rpm
+    evr: 3.55.0-1.1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/systemd-263-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 18515554
-    checksum: sha256:2caa368f8d7521a8a2c46f1bacb406ba597e8920ccc4b30a156014e6749f7fee
+    size: 21211416
+    checksum: sha256:633231c7be31d0cf330108866f2e3ae88a0cffb59fc4f6b62244843fe38d5f56
     name: systemd
-    evr: 261.2-1.1.hum1
+    evr: 263-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/t/tar-1.35-10.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2448940
@@ -1174,12 +1180,12 @@ arches:
     checksum: sha256:d6569bd399e34b61174cb31e387a7e5e4e9621cddbdf810c48a3adb50763673f
     name: util-linux
     evr: 2.42.4-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/x/xz-5.8.4-3.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/x/xz-5.8.5-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2851550
-    checksum: sha256:21f95104646786546df823a9ef5d83ac2eaa03faaa3e5dced4d426ff1973f3d5
+    size: 3140096
+    checksum: sha256:91e90f40785a3f3100e57aa3ef25ebd33cd832e97e9a060f556fcb73c1ea363f
     name: xz
-    evr: 1:5.8.4-3.hum1
+    evr: 1:5.8.5-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/z/zlib-ng-2.3.3-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2464647
@@ -1272,20 +1278,20 @@ arches:
     name: cyrus-sasl-lib
     evr: 2.1.28-37.2.hum1
     sourcerpm: cyrus-sasl-2.1.28-37.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/e/expat-2.11.0-0.3.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/e/expat-2.11.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 154502
-    checksum: sha256:7d00c49cd66de1ce53927c95c8d9246951aba34ac6e62ee09ea101d065023187
+    size: 154529
+    checksum: sha256:3b3c2e6785476b1e858599b6810e0e0717e327538d4d1be6e9d4065996da4345
     name: expat
-    evr: 2.11.0-0.3.hum1
-    sourcerpm: expat-2.11.0-0.3.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/f/filesystem-3.18-59.1.hum1.x86_64.rpm
+    evr: 2.11.0-1.hum1
+    sourcerpm: expat-2.11.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/f/filesystem-3.18-60.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 7558406
-    checksum: sha256:ff5277280142ac0c4523a9b1a0ba7fdab9aa4e7a112efdf5d92890b9900235d8
+    size: 7508353
+    checksum: sha256:44223b1245beb13b58707d3310032c5d2775e4a230bb9386079fa815b6df173a
     name: filesystem
-    evr: 3.18-59.1.hum1
-    sourcerpm: filesystem-3.18-59.1.hum1.src.rpm
+    evr: 3.18-60.hum1
+    sourcerpm: filesystem-3.18-60.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/f/findutils-4.11.0-2.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 627835
@@ -1307,34 +1313,34 @@ arches:
     name: git-core
     evr: 2.56.1-1.1.hum1
     sourcerpm: git-2.56.1-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-2.43-9.7.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-2.43-10.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 2507353
-    checksum: sha256:828d655bfd1100bb3880ae782f9fd294ef8016d59741987c88b29963a8640234
+    size: 2510688
+    checksum: sha256:da7c3ebbf1e5ae957a8c4ec683b8bc4aa9f86e689f749e517e296728a2e7e800
     name: glibc
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-common-2.43-9.7.hum1.x86_64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-common-2.43-10.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 394705
-    checksum: sha256:c6dfd226e2d6a8cc7e91d60c1c6f6e4ff1865ac83256ea70e9d0478079f74ec9
+    size: 397622
+    checksum: sha256:a73ab04597ce9c741d2730f3022e815f0eb737a769b893d4dd5e6554c8f12844
     name: glibc-common
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-gconv-extra-2.43-9.7.hum1.x86_64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-gconv-extra-2.43-10.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1813364
-    checksum: sha256:170442cce39adff6ba4fc7e0973314c2076eabd8a64b4e1d6b12812a664488dd
+    size: 1820107
+    checksum: sha256:86f645e22995d61abcf61febd10b83e85f5ca40646a1ccfe670838f318ce83dd
     name: glibc-gconv-extra
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-minimal-langpack-2.43-9.7.hum1.x86_64.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/glibc-minimal-langpack-2.43-10.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 90893
-    checksum: sha256:70c5a47d10bc4a81ef711fd4a0dbdebd2ce0dbedbae6289c8b65949943359136
+    size: 93829
+    checksum: sha256:fc5651dba526706557f53d1a5bc094154afc02355c6c78c83b328382e95c1ab9
     name: glibc-minimal-langpack
-    evr: 2.43-9.7.hum1
-    sourcerpm: glibc-2.43-9.7.hum1.src.rpm
+    evr: 2.43-10.hum1
+    sourcerpm: glibc-2.43-10.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gmp-6.3.0-6.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 336393
@@ -1391,13 +1397,13 @@ arches:
     name: gnupg2-verify
     evr: 2.4.9-19.hum1
     sourcerpm: gnupg2-2.4.9-19.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gnutls-3.8.14-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/gnutls-3.8.14-2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 1509702
-    checksum: sha256:e221b88e1f032cd8f4831970868099bb44e1d01363d81a50cbf9cf20dc7218c1
+    size: 1506925
+    checksum: sha256:4c4350b824aa3228992c923b5e771c1b51df220f8fe030f5650d670d95537e12
     name: gnutls
-    evr: 3.8.14-1.hum1
-    sourcerpm: gnutls-3.8.14-1.hum1.src.rpm
+    evr: 3.8.14-2.hum1
+    sourcerpm: gnutls-3.8.14-2.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/g/grep-3.12-5.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 315817
@@ -1426,20 +1432,20 @@ arches:
     name: keyutils-libs
     evr: 1.6.3-8.1.hum1
     sourcerpm: keyutils-1.6.3-8.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/krb5-libs-1.22.3-1.1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/k/krb5-libs-1.22.4-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 835189
-    checksum: sha256:947f698ad92af473bc5789bc98b8229f59f1fcad263664c2feb90b9c38370754
+    size: 836091
+    checksum: sha256:5af74fe94aaa1499c75367d00a4b14fdbdbe9daf27e23d501d5d02c36a010b0f
     name: krb5-libs
-    evr: 1.22.3-1.1.hum1
-    sourcerpm: krb5-1.22.3-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/less-710-2.hum1.x86_64.rpm
+    evr: 1.22.4-1.hum1
+    sourcerpm: krb5-1.22.4-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/less-710-4.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 246151
-    checksum: sha256:40f626bfa7469758c850878df4585f0041c323ab94bda3544930a377a7a75143
+    size: 246521
+    checksum: sha256:86865d017363400d3383ca6cf8b2cff657c729dfe28ec53be6325c7758e2dd8f
     name: less
-    evr: 710-2.hum1
-    sourcerpm: less-710-2.hum1.src.rpm
+    evr: 710-4.hum1
+    sourcerpm: less-710-4.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libacl-2.4.0-3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 34388
@@ -1454,13 +1460,13 @@ arches:
     name: libassuan
     evr: 2.5.7-6.1.hum1
     sourcerpm: libassuan-2.5.7-6.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libattr-2.6.0-9.1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libattr-2.6.0-2.2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 24660
-    checksum: sha256:6e3c2be2eaca96854af4c96ea846d0af9bd7e45fc0d736ddfa79943783d22238
+    size: 24810
+    checksum: sha256:b42d53c7bba8b62ecd1c3c1be76164f704517d44f67a198297cd6ed9a25ef0a0
     name: libattr
-    evr: 2.6.0-9.1.hum1
-    sourcerpm: attr-2.6.0-9.1.hum1.src.rpm
+    evr: 2.6.0-2.2.hum1
+    sourcerpm: attr-2.6.0-2.2.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libbrotli-1.2.1-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 363522
@@ -1489,13 +1495,13 @@ arches:
     name: libcbor
     evr: 0.15.1-1.hum1
     sourcerpm: libcbor-0.15.1-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcom_err-1.47.4-2.1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcom_err-1.47.4-3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 33510
-    checksum: sha256:d73ba996869555cf9b30efeac5def28c325cdca7b6019ccd2d6f91060a8ecb2b
+    size: 33119
+    checksum: sha256:630fef046809cd088dd30b4c7fe6e9a857f92f1861b7dcdfb8fdd9a53b03684e
     name: libcom_err
-    evr: 1.47.4-2.1.hum1
-    sourcerpm: e2fsprogs-1.47.4-2.1.hum1.src.rpm
+    evr: 1.47.4-3.hum1
+    sourcerpm: e2fsprogs-1.47.4-3.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libcurl-8.24.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 530792
@@ -1573,20 +1579,20 @@ arches:
     name: libksba
     evr: 1.9.2-1.hum1
     sourcerpm: libksba-1.9.2-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp2-1.71.0-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp2-1.72.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 86516
-    checksum: sha256:79dae8318510f275c9341dd3aa34b6dcd755190ce8f81e935861f010ef869f62
+    size: 88252
+    checksum: sha256:31d84b1d0225c8d33f5f929e10b6b1001acc612e7a9e0c8f75b14b3c360b5c94
     name: libnghttp2
-    evr: 1.71.0-1.hum1
-    sourcerpm: nghttp2-1.71.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp3-1.19.0-1.hum1.x86_64.rpm
+    evr: 1.72.0-0.1.hum1
+    sourcerpm: nghttp2-1.72.0-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libnghttp3-1.20.0-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 82557
-    checksum: sha256:852ec6c57638b224be675d7bfe59dd776af549188267adb1a5b9edefeb5e6202
+    size: 85881
+    checksum: sha256:b0ff7434d267890fb5cd239902492a19422c7e7263c9938cc116bb9f1751fbaf
     name: libnghttp3
-    evr: 1.19.0-1.hum1
-    sourcerpm: nghttp3-1.19.0-1.hum1.src.rpm
+    evr: 1.20.0-1.hum1
+    sourcerpm: nghttp3-1.20.0-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libpsl-0.23.3-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 74604
@@ -1594,20 +1600,20 @@ arches:
     name: libpsl
     evr: 0.23.3-1.1.hum1
     sourcerpm: libpsl-0.23.3-1.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libselinux-3.12-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libselinux-3.12.1-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 116544
-    checksum: sha256:53a43c27b7ac69aea797542467413466f70449a2c1f3d28a4235dfa3b399981d
+    size: 116983
+    checksum: sha256:6b2c861e8f906b2464848a2f99e10c2167f336b347919e84b63c550ded00d909
     name: libselinux
-    evr: 3.12-1.hum1
-    sourcerpm: libselinux-3.12-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libsepol-3.12-1.hum1.x86_64.rpm
+    evr: 3.12.1-1.hum1
+    sourcerpm: libselinux-3.12.1-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libsepol-3.12.1-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 375549
-    checksum: sha256:14ac5a835cb1ebfc3794f09105f981f1f7949e5ba428e3a3719c7d347c26f334
+    size: 375649
+    checksum: sha256:1f9514e8be7e1ec90a20b7053352205befbafff7fb8107d1ea112b5e6121f873
     name: libsepol
-    evr: 3.12-1.hum1
-    sourcerpm: libsepol-3.12-1.hum1.src.rpm
+    evr: 3.12.1-1.hum1
+    sourcerpm: libsepol-3.12.1-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libssh-0.12.2-2.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 307966
@@ -1629,13 +1635,13 @@ arches:
     name: libtasn1
     evr: 4.21.0-4.hum1
     sourcerpm: libtasn1-4.21.0-4.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libtool-ltdl-2.6.2-2.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libtool-ltdl-2.6.2-3.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 42669
-    checksum: sha256:813dc9e811a4ceb70104472fea3083210b2a88995c52dea5f66903faad6392ea
+    size: 42645
+    checksum: sha256:83c4e30e8e1cf9d48eedca15b6cc57bd2539a564ae9a946c45afbd5d39b067fd
     name: libtool-ltdl
-    evr: 2.6.2-2.hum1
-    sourcerpm: libtool-2.6.2-2.hum1.src.rpm
+    evr: 2.6.2-3.hum1
+    sourcerpm: libtool-2.6.2-3.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/l/libunistring-1.5-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 635736
@@ -1678,20 +1684,20 @@ arches:
     name: mpdecimal
     evr: 4.0.1-4.1.hum1
     sourcerpm: mpdecimal-4.0.1-4.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ncurses-base-6.6-3.1.hum1.noarch.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ncurses-base-6.6-4.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 108940
-    checksum: sha256:30ed71a8e8b6f1ac606e56c8a44e17dae4c62a85aa24e90008f198aacd175560
+    size: 108912
+    checksum: sha256:207e3a97d96f095d556214c281c2f11fc8af3aeeea0026856e2f67b516206118
     name: ncurses-base
-    evr: 6.6-3.1.hum1
-    sourcerpm: ncurses-6.6-3.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ncurses-libs-6.6-3.1.hum1.x86_64.rpm
+    evr: 6.6-4.hum1
+    sourcerpm: ncurses-6.6-4.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ncurses-libs-6.6-4.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 363401
-    checksum: sha256:cc130d2bd6092e830db663935fd796cc5791fcf9c146a7b844d73fd0edc0fddf
+    size: 363543
+    checksum: sha256:676302a781707b794b1ffe9de00230fc1489e36a27f6fefe1a5b67fca8f0117b
     name: ncurses-libs
-    evr: 6.6-3.1.hum1
-    sourcerpm: ncurses-6.6-3.1.hum1.src.rpm
+    evr: 6.6-4.hum1
+    sourcerpm: ncurses-6.6-4.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/nettle-4.0-5.5.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 447335
@@ -1699,20 +1705,20 @@ arches:
     name: nettle
     evr: 4.0-5.5.hum1
     sourcerpm: nettle-4.0-5.5.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.26.0-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-1.27.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 185088
-    checksum: sha256:e5bad4fbae5868eca79ac8dbe19dbbba1d782940a317b5711851cd8115719e6f
+    size: 190443
+    checksum: sha256:fea5d6c50b4c717b03aa7fd6af088d0eadac8d43b3892bbe88711bc96f7d9088
     name: ngtcp2
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.26.0-1.hum1.x86_64.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/ngtcp2-crypto-ossl-1.27.0-0.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 33753
-    checksum: sha256:8994e4966320b01a5507de7979ecc6bbce014384b7d4a30182da378bbf7cd3d0
+    size: 33917
+    checksum: sha256:107fe213beb4001894c16b58c090d085cf4e10434f0e27491857afea5a067946
     name: ngtcp2-crypto-ossl
-    evr: 1.26.0-1.hum1
-    sourcerpm: ngtcp2-1.26.0-1.hum1.src.rpm
+    evr: 1.27.0-0.1.hum1
+    sourcerpm: ngtcp2-1.27.0-0.1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/n/npth-1.8-6.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 31402
@@ -1776,27 +1782,27 @@ arches:
     name: pam-libs
     evr: 1.7.2-4.2.hum1
     sourcerpm: pam-1.7.2-4.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/pcre2-10.49-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/pcre2-10.50-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 293263
-    checksum: sha256:a1525ed78f910cb31999e569e0251b03895d06a9b39208fee339b5a6a422c6f7
+    size: 290533
+    checksum: sha256:6944a09c60f6999cf37b23dfca3585be084b2f26b3b7c7713390815596e76c5f
     name: pcre2
-    evr: 10.49-1.hum1
-    sourcerpm: pcre2-10.49-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/pcre2-syntax-10.49-1.hum1.noarch.rpm
+    evr: 10.50-1.hum1
+    sourcerpm: pcre2-10.50-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/pcre2-syntax-10.50-1.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 179283
-    checksum: sha256:85986f0689fdae9e7e3a60903a2df92e2f617cb9899665ffd7eb888a0efd1295
+    size: 192252
+    checksum: sha256:c3626cbf82b53b2c7820c06f9f3f6649f9bbe87e7c00861c14fe147cde9b2e90
     name: pcre2-syntax
-    evr: 10.49-1.hum1
-    sourcerpm: pcre2-10.49-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/publicsuffix-list-dafsa-20260624-2.1.hum1.noarch.rpm
+    evr: 10.50-1.hum1
+    sourcerpm: pcre2-10.50-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/publicsuffix-list-dafsa-20261213-1.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 67841
-    checksum: sha256:2e118c20f143a368d7a2368e0f6d56000223f2bccffa1eca31aed565e87bc3ea
+    size: 69741
+    checksum: sha256:958830685327ce132414ecfb23f7c748280bf153d62812725f30cb3ad00bfc73
     name: publicsuffix-list-dafsa
-    evr: 20260624-2.1.hum1
-    sourcerpm: publicsuffix-list-20260624-2.1.hum1.src.rpm
+    evr: 20261213-1.hum1
+    sourcerpm: publicsuffix-list-20261213-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python-pip-wheel-26.3-1.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 1375972
@@ -1804,27 +1810,27 @@ arches:
     name: python-pip-wheel
     evr: 26.3-1.hum1
     sourcerpm: python-pip-26.3-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python-unversioned-command-3.14.10-2.2.hum1.noarch.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python-unversioned-command-3.14.11-1.hum1.noarch.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 18397
-    checksum: sha256:d02a4ccac01bfceefdf1d3218e3cac35d34df7481a2cced0abb2e723ba6c5db7
+    size: 18392
+    checksum: sha256:e6ee9088c2190665091356d9fb1a36af3cb61a5906309eec69c9ff04ca6e8726
     name: python-unversioned-command
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-3.14.10-2.2.hum1.x86_64.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-3.14.11-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 36715
-    checksum: sha256:85b6368d410df32f251b7c3c1f899a5aa2ca0ca324a0d027c639da4478a28c54
+    size: 36684
+    checksum: sha256:df4e4535ab437aaebd27754853da17c631943a33fc553bfd846c18ee23144f3a
     name: python3
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-libs-3.14.10-2.2.hum1.x86_64.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/p/python3-libs-3.14.11-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 10778151
-    checksum: sha256:daf4c5437ce53b261c3fd23aa841624d363d712ea7aefd026feca98c73c59146
+    size: 10803246
+    checksum: sha256:8779b609dc4e82aa8127a72259886703d5cf9222afa973b8126e9259d1f4084c
     name: python3-libs
-    evr: 3.14.10-2.2.hum1
-    sourcerpm: python3.14-3.14.10-2.2.hum1.src.rpm
+    evr: 3.14.11-1.hum1
+    sourcerpm: python3.14-3.14.11-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/r/readline-8.3-7.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 241235
@@ -1846,20 +1852,20 @@ arches:
     name: setup
     evr: 2.15.1-5.hum1
     sourcerpm: setup-2.15.1-5.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.55.0-1.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/sqlite-libs-3.55.0-1.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 881289
-    checksum: sha256:ee442fa9b71872c464042479bdaffab72cb410e97b3fb419ef2522b1ece2d904
+    size: 881536
+    checksum: sha256:dabe095f89f4fb21305387260e8d4f6c8082b1e6957c5437a28c2e35efe3483f
     name: sqlite-libs
-    evr: 3.55.0-1.hum1
-    sourcerpm: sqlite-3.55.0-1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/systemd-libs-261.2-1.1.hum1.x86_64.rpm
+    evr: 3.55.0-1.1.hum1
+    sourcerpm: sqlite-3.55.0-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/s/systemd-libs-263-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 969255
-    checksum: sha256:aabb71f284f5eda0738a1a14869c8c9eaa6b4bc2d871e79b22af160a95e46da6
+    size: 1053454
+    checksum: sha256:f6a5b60d84602b0c11176bf9324d38a3646cb5ae481eb83d2b78b3fc9ecd3c95
     name: systemd-libs
-    evr: 261.2-1.1.hum1
-    sourcerpm: systemd-261.2-1.1.hum1.src.rpm
+    evr: 263-1.hum1
+    sourcerpm: systemd-263-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/t/tar-1.35-10.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 898743
@@ -1888,13 +1894,13 @@ arches:
     name: unzip
     evr: 6.0-71.1.hum1
     sourcerpm: unzip-6.0-71.1.hum1.src.rpm
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/x/xz-libs-5.8.4-3.hum1.x86_64.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/x/xz-libs-5.8.5-1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
-    size: 125609
-    checksum: sha256:2e94a48724f8569e186691cc5d36078f36ab94c33a48aeee985d2980dc7a1cf0
+    size: 127313
+    checksum: sha256:c358c966d7186ece52ec08fcc319cdf19685c70bff09ee5089fb24f4bf27d16b
     name: xz-libs
-    evr: 1:5.8.4-3.hum1
-    sourcerpm: xz-5.8.4-3.hum1.src.rpm
+    evr: 1:5.8.5-1.hum1
+    sourcerpm: xz-5.8.5-1.hum1.src.rpm
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/x86_64/Packages/z/zlib-ng-compat-2.3.3-6.1.hum1.x86_64.rpm
     repoid: public-hummingbird-x86_64-rpms
     size: 97435
@@ -1909,6 +1915,12 @@ arches:
     checksum: sha256:5ce20eee9153b8815f6ab7ff6f81f7b1f8b2686f164dcc526017e76be83bcb52
     name: acl
     evr: 2.4.0-3.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/a/attr-2.6.0-2.2.hum1.src.rpm
+    repoid: public-hummingbird-source-rpms
+    size: 398656
+    checksum: sha256:90a387e4a19d977b964e8849c79394788925167034131e28202b72c1afb921b6
+    name: attr
+    evr: 2.6.0-2.2.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/a/audit-4.2.2-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 852228
@@ -1969,24 +1981,24 @@ arches:
     checksum: sha256:037ba9c6e5ab548739bc3197d5360da9cb1e36fc7dcf0de34008b6a3b237892e
     name: cyrus-sasl
     evr: 2.1.28-37.2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/e2fsprogs-1.47.4-2.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/e2fsprogs-1.47.4-3.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 7760806
-    checksum: sha256:fbec2afbe768d6be838f304ca4003b21630e5e759bb1fd2e9a79b636d90c1842
+    size: 7684144
+    checksum: sha256:842ebedf2088d365b0e6557b9cb4dd1807b47260d45fba370d8895b135934f40
     name: e2fsprogs
-    evr: 1.47.4-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/expat-2.11.0-0.3.hum1.src.rpm
+    evr: 1.47.4-3.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/e/expat-2.11.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 932294
-    checksum: sha256:25eb78dd17752070fa867db3e6aa1d6fd5e2562b481c3022a291e61eb6534f0b
+    size: 933358
+    checksum: sha256:4a53caed065321e38ca80225ac783cd281417760c26fa497c6f965b7a34a0014
     name: expat
-    evr: 2.11.0-0.3.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/filesystem-3.18-59.1.hum1.src.rpm
+    evr: 2.11.0-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/filesystem-3.18-60.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 307069
-    checksum: sha256:716eceb88a66a435893d53acffc5236d0da0f69240cb855be5d77cd216d76c34
+    size: 307073
+    checksum: sha256:207030c4f5381da6b19f07f48ecf0d1c19126c3b61a049a370c3a0698af1aaaa
     name: filesystem
-    evr: 3.18-59.1.hum1
+    evr: 3.18-60.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/f/findutils-4.11.0-2.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2544119
@@ -2011,12 +2023,12 @@ arches:
     checksum: sha256:92ded86ea467be8ef12316ea83f84e27c34b056adc3958d8e791f2fd9a269c20
     name: git
     evr: 2.56.1-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/glibc-2.43-9.7.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/glibc-2.43-10.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 22524643
-    checksum: sha256:e34420286ea0f555aad3699791283d163c1d7a9aff9638e96464bda519214f8f
+    size: 21976027
+    checksum: sha256:2f9413444c4d74a0caff9b196be5270e5f59289d41b4231cfead2afe5a746ff1
     name: glibc
-    evr: 2.43-9.7.hum1
+    evr: 2.43-10.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gmp-6.3.0-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2179011
@@ -2035,12 +2047,12 @@ arches:
     checksum: sha256:aa52aa3714710c34be35a8de662d9105b132bcbed21138a0cae4aabf1a0e3f3c
     name: gnupg2
     evr: 2.4.9-19.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gnutls-3.8.14-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/gnutls-3.8.14-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 55710675
-    checksum: sha256:45eeaac36d15133653f47b30f23bb97a5b4659444d5ad3472c768f70d13c1e93
+    size: 60223134
+    checksum: sha256:aecc3d4fa778ed4951b0c68770ce832998980b62ae6a7d66bdf3929c78e74172
     name: gnutls
-    evr: 3.8.14-1.hum1
+    evr: 3.8.14-2.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/g/grep-3.12-5.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2166369
@@ -2065,18 +2077,18 @@ arches:
     checksum: sha256:2213332e70007bf28b543d3f732eaf98ad6967735f03d162565c922dc7df03d1
     name: keyutils
     evr: 1.6.3-8.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/k/krb5-1.22.3-1.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/k/krb5-1.22.4-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 8878342
-    checksum: sha256:85d91a1b4ce2ca7174b11cced35813c2a3d5941e1de2b27a9d4a8512ea297b17
+    size: 8888915
+    checksum: sha256:0972cb51643f489c6eb1979be2e45973b7498c402a42dc2cc8c464fcd5b01b8a
     name: krb5
-    evr: 1.22.3-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/less-710-2.hum1.src.rpm
+    evr: 1.22.4-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/less-710-4.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 1158775
-    checksum: sha256:f9522886911be498efc8e91ad66f9e65f19d65ed338477b0754803a76c160b92
+    size: 1159549
+    checksum: sha256:5d28a09695b641ef3d96d8d10ff50bee15be5a74d1d46a5ce356a4c34177526b
     name: less
-    evr: 710-2.hum1
+    evr: 710-4.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libassuan-2.5.7-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 642027
@@ -2161,18 +2173,18 @@ arches:
     checksum: sha256:2d5e164029e9315942dd9335eb954a841f47c9685580e5fca18407ffa0512b3e
     name: libpsl
     evr: 0.23.3-1.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libselinux-3.12-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libselinux-3.12.1-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 334126
-    checksum: sha256:fede13fdf6a570dbbe7212314585e6378553d429c7dba413e1ac151dc66e4636
+    size: 336830
+    checksum: sha256:16164a50600042942baf3a1a73c5bf7aa9997d36a58600942e71128a5441e875
     name: libselinux
-    evr: 3.12-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libsepol-3.12-1.hum1.src.rpm
+    evr: 3.12.1-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libsepol-3.12.1-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 592823
-    checksum: sha256:341cad1de4882c41f7625065d85ecd0c2f03728085fcac332644c2321361c1d3
+    size: 597412
+    checksum: sha256:baab7d882026254b79de482aa3560f2c1e4fba0acf7ff4ad4d699ba74b947b7c
     name: libsepol
-    evr: 3.12-1.hum1
+    evr: 3.12.1-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libssh-0.12.2-2.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 788197
@@ -2185,12 +2197,12 @@ arches:
     checksum: sha256:633d57b2e9aea54f5641638344f33c59024f1114701a6cd9416d2c3c96f6ca22
     name: libtasn1
     evr: 4.21.0-4.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libtool-2.6.2-2.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libtool-2.6.2-3.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 1124121
-    checksum: sha256:4cbfcfb18fd6e0200a23e2061f8265e271b02452e2681df29025c29c9d9d9ede
+    size: 1124126
+    checksum: sha256:72e5f0d22f71bcb9d53c3b8d510b851c3c902262dbeffe8adff88c8e41b87d57
     name: libtool
-    evr: 2.6.2-2.hum1
+    evr: 2.6.2-3.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/l/libunistring-1.5-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2878498
@@ -2215,36 +2227,36 @@ arches:
     checksum: sha256:6502b1bb3f4da42b9223aacaab27c5fe3d19f02f57fe091948a6f5245e8805ba
     name: mpdecimal
     evr: 4.0.1-4.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ncurses-6.6-3.1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ncurses-6.6-4.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 3866169
-    checksum: sha256:a3a40becd64e71e8ebedbc17f52fefc4afa02ec7d50970befccb275e1d41715c
+    size: 3875345
+    checksum: sha256:8873f4fa676b5d094d06c1b336e29075d983fa39314dbf95970b8b5d63c9072a
     name: ncurses
-    evr: 6.6-3.1.hum1
+    evr: 6.6-4.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nettle-4.0-5.5.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2689505
     checksum: sha256:9ffe45a679156f2284dfac351721e2572377b8e18665d78a5af24d70a79b9871
     name: nettle
     evr: 4.0-5.5.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp2-1.71.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp2-1.72.0-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2064278
-    checksum: sha256:a740d2aa45ada5e2c1196dfd0289936135c92d194283aca05469810edeed13cd
+    size: 2843199
+    checksum: sha256:1919809c21887277fe91c94b7b652dfefff125afacb124d8d2ce2c0dbf820276
     name: nghttp2
-    evr: 1.71.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp3-1.19.0-1.hum1.src.rpm
+    evr: 1.72.0-0.1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/nghttp3-1.20.0-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 445356
-    checksum: sha256:5ed1c88fd1c43275a9e6e22d37a2161ce8c6a806f41b99d11053eaa4d9496e72
+    size: 465768
+    checksum: sha256:1757b4fa0d9791dbf0d746b446a449ca2475dc8ce329d2bd55f5a05bd162dfaa
     name: nghttp3
-    evr: 1.19.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ngtcp2-1.26.0-1.hum1.src.rpm
+    evr: 1.20.0-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/ngtcp2-1.27.0-0.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 777655
-    checksum: sha256:f322a6e17fdab973bf1b1604730c48f727b149dcbe173b1d83a08fb8d05c73fe
+    size: 788959
+    checksum: sha256:795c2eaf4b869384d16268e483cbfcd31d867a4fb7423dc9552d5788322a71cf
     name: ngtcp2
-    evr: 1.26.0-1.hum1
+    evr: 1.27.0-0.1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/n/npth-1.8-6.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 343244
@@ -2281,30 +2293,30 @@ arches:
     checksum: sha256:ee3d242186b71bdf12b49dbc574e69cbba50a7250f5f433b639dc5d6e73aa2bf
     name: pam
     evr: 1.7.2-4.2.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/pcre2-10.49-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/pcre2-10.50-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2252493
-    checksum: sha256:e705c4af662c3bc99094bd3f167cee759daba1124056ac1c6c91b90eff34d8b1
+    size: 2637107
+    checksum: sha256:d7e67d4decb0888d4d852f4bd2d8bedb0dd042244afb3a5300aff1c1da3f6957
     name: pcre2
-    evr: 10.49-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/publicsuffix-list-20260624-2.1.hum1.src.rpm
+    evr: 10.50-1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/publicsuffix-list-20261213-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 113640
-    checksum: sha256:289215502f926ebde07e6e2ff12bda92dcce172d26905cb37f4b55ac9d957e17
+    size: 118592
+    checksum: sha256:05d3e55e970ed2417f8fd50bd06fc1277d06532facef19081194985d34d5dcc4
     name: publicsuffix-list
-    evr: 20260624-2.1.hum1
+    evr: 20261213-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python-pip-26.3-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 10664439
     checksum: sha256:bb5f8a3f961ad46f42283be8eeca1e32616a20466b8c1bd29fc5a07f3734f4f3
     name: python-pip
     evr: 26.3-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python3.14-3.14.10-2.2.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/p/python3.14-3.14.11-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 24415985
-    checksum: sha256:13c9e9d27a072cbf86aefcf55a29b4174dee50c64741a0e6599f45025fed1915
+    size: 24406560
+    checksum: sha256:630a979091f39315a095974a9906f2338feab0ca3797580d2d07e93ee135794d
     name: python3.14
-    evr: 3.14.10-2.2.hum1
+    evr: 3.14.11-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/r/readline-8.3-7.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 3468290
@@ -2323,18 +2335,18 @@ arches:
     checksum: sha256:478d2d9c51818c4a676ea3b8b4e31a2745ad938e3d7379136ef6f88783f2ee0c
     name: setup
     evr: 2.15.1-5.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/sqlite-3.55.0-1.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/sqlite-3.55.0-1.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 26710989
-    checksum: sha256:28a78a1b011e6a5ca83f43c2952594b7bb89741dde6fcc188ed27d637539703b
+    size: 26719658
+    checksum: sha256:82ba18165b19943212aba0c0daf685a842474e887c8510249e180ab43cd02636
     name: sqlite
-    evr: 3.55.0-1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/systemd-261.2-1.1.hum1.src.rpm
+    evr: 3.55.0-1.1.hum1
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/s/systemd-263-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 18515554
-    checksum: sha256:2caa368f8d7521a8a2c46f1bacb406ba597e8920ccc4b30a156014e6749f7fee
+    size: 21211416
+    checksum: sha256:633231c7be31d0cf330108866f2e3ae88a0cffb59fc4f6b62244843fe38d5f56
     name: systemd
-    evr: 261.2-1.1.hum1
+    evr: 263-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/t/tar-1.35-10.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2448940
@@ -2365,12 +2377,12 @@ arches:
     checksum: sha256:d6569bd399e34b61174cb31e387a7e5e4e9621cddbdf810c48a3adb50763673f
     name: util-linux
     evr: 2.42.4-2.1.hum1
-  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/x/xz-5.8.4-3.hum1.src.rpm
+  - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/x/xz-5.8.5-1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
-    size: 2851550
-    checksum: sha256:21f95104646786546df823a9ef5d83ac2eaa03faaa3e5dced4d426ff1973f3d5
+    size: 3140096
+    checksum: sha256:91e90f40785a3f3100e57aa3ef25ebd33cd832e97e9a060f556fcb73c1ea363f
     name: xz
-    evr: 1:5.8.4-3.hum1
+    evr: 1:5.8.5-1.hum1
   - url: https://packages.redhat.com/api/pulp-content/public-hummingbird/source/Packages/z/zlib-ng-2.3.3-6.1.hum1.src.rpm
     repoid: public-hummingbird-source-rpms
     size: 2464647
