@@ -25,7 +25,7 @@ RUN NODE_ENV='production' VERSION=${KARGO_VERSION} pnpm run build
 ####################################################################################################
 # back-end-builder
 ####################################################################################################
-FROM registry.access.redhat.com/hi/go:1.27@sha256:f7b3333555059fbaa09219283fcd91deffc958d8c249916f7e00c2b309f2c731 AS back-end-builder
+FROM registry.access.redhat.com/hi/go:1.27@sha256:3421a1b867d364a45764dfae84c716f9ca70f5def5967676f0fa2378b9a81615 AS back-end-builder
 
 ARG KARGO_VERSION
 ARG CGO_ENABLED=0
